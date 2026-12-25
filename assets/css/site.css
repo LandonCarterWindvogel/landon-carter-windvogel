@@ -537,3 +537,13 @@ html:not(.js) .reveal, .no-reveal { opacity: 1; transform: none; }
   .cursor { display: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+
+/* 320px: let the long email wrap instead of widening the page */
+.contact-copy, .contact-form { min-width: 0; }
+.contact-links a { max-width: 100%; overflow-wrap: anywhere; }
+/* Comfortable tap targets for small text links */
+.crumbs a, .footer > .shell > div a { display: inline-block; padding-block: 6px; }
+.case-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding-block: clamp(48px, 7vw, 96px); }
+.case-cta h2 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
+/* Keep hero copy readable over the shader on small screens */
+@media (max-width: 640px) { .hero__gl.is-live { opacity: 0.45; } }
